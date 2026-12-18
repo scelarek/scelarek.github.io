@@ -2,14 +2,6 @@
   "updated": "Dec 17, 2026",
   "events": [
     {
-      "title": "PEAR Dinner Social",
-      "start": "2026-12-17T18:30:00-08:00",
-      "date": "Thu, Dec 17",
-      "time": "6:30 PM",
-      "location": "Cartopia at 1207 SE Hawthorne",
-      "url": "https://www.meetup.com/portland-effective-altruism-and-rationality/events/317614218/"
-    },
-    {
       "title": "PEAR's Secular Solstice",
       "start": "2026-12-19T17:30:00-08:00",
       "date": "Sat, Dec 19",
@@ -64,6 +56,14 @@
       "time": "6:30 PM",
       "location": "Cartopia at 1207 SE Hawthorne",
       "url": "https://www.meetup.com/portland-effective-altruism-and-rationality/events/jvbbvtykccblc/"
+    },
+    {
+      "title": "PEAR Dinner Social",
+      "start": "2027-02-04T18:30:00-08:00",
+      "date": "Thu, Feb 4",
+      "time": "6:30 PM",
+      "location": "Cartopia at 1207 SE Hawthorne",
+      "url": "https://www.meetup.com/portland-effective-altruism-and-rationality/events/jvbbvtykcdbgb/"
     }
   ]
 }
